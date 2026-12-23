@@ -141,7 +141,7 @@ Click the Run icon. All dependencies are automatically handled by PlatformIO.
 
 Click the image below to view a demo of the full project in action.
 
-[![Click to watch the demo](demo/thumbnail.png)](demo/demo.mp4)
+https://github.com/user-attachments/assets/b6047638-f7f1-4eac-9d04-ced19072eba9
 
 ## Credits
 
